@@ -18,12 +18,12 @@ Your assembly_kit folder should be at: <steam_location>\SteamApps\common\Total W
 4. Delete all the contents in assembly_kit/raw_data/
 5. Download and install [GitHub Desktop](https://desktop.github.com/)
 6. Login using your GitHub account and then click "Clone a repository from the Internet..."
-
+[[images/[GUIDE]-Cloning-This-Repository-for-DAVE/step6.png]]
 7. Go to the URL tab and enter the DAVE repository's URL and the location of the raw folder and hit Clone
 The URL of the DAVE repo: https://github.com/ZadesSC/tt3k_dw9_dave.git
-
+[[images/[GUIDE]-Cloning-This-Repository-for-DAVE/step7.png]]
 8. Now go to your backup you made you 3 and copy everything back **except for the db/ folder**, your end result should look something like this:
-
+[[images/[GUIDE]-Cloning-This-Repository-for-DAVE/step8.png]]
 9. Open DAVE and go to "Local Changes" -> "Display Local Changes" to see that local changes has been added into DAVE
-
+[[images/[GUIDE]-Cloning-This-Repository-for-DAVE/step9.png]]
 
