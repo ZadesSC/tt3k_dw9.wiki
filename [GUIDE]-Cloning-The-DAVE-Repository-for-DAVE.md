@@ -1,5 +1,9 @@
 This is for anyone that wants to clone the changes to DAVE either to contribute or just to screw around in DAVE.  The vanilla branch can also be used to revert to vanilla branches for making/testing your own things.
 
+### Important Notes About the DAVE repository
+* There is only enough changes for ceos_data.ccd to compile
+* To compile startpos you will need to have the mod's main pack file in the data/ directory and set to type Movie
+
 ### General Steps:
 1. Backup everything in the raw folder
 2. Empty your raw folder
