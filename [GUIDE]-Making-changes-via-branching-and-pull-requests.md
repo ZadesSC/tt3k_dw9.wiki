@@ -20,6 +20,6 @@ The guide does say to use Github Desktop but if you can use SourceTree that will
 12.  Make changes and commits here
 13. If you are super paranoid about merge conflicts and me rejecting stuff, for each singular complete thing, make a commit.  For example if you are adding 5 titles, make a commit after each one.  This is so that even if there is a merge issue I can prob go and cherry pick individual commits to add in.
 14.  After you are done with changes, test to make sure that your changes work and that ceos and startpos builds
-15.  Push the changes to your origin version of your branch (this can technically done whenever since it's your own branch, you don't need to push only when you are done with all your changes
+15.  Push the changes to your origin version of your branch (this can technically be done whenever since it's your own branch, you don't need to push only when you are done with all your changes)
 15. Submit a pull request to merge your branch into **develop**
 16.  Afterwards if I merge it and everything is good and you want to add more stuff, start from step 8 and make sure you **make a new branch**, do not use the old branch
